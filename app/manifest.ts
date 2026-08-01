@@ -1,0 +1,1 @@
+import type { MetadataRoute } from "next"; export default function manifest(): MetadataRoute.Manifest { return { name: "망원경으로 보이는 세상", short_name: "천문알리기", description: "천문 교육과 공개 관측 프로젝트", start_url: "/", display: "standalone", background_color: "#07101D", theme_color: "#07101D", icons: [{ src: "/favicon.svg", sizes: "any", type: "image/svg+xml" }] }; }

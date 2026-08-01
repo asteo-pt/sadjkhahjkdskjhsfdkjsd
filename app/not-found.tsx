@@ -1,0 +1,1 @@
+import Link from "next/link"; export default function NotFound() { return <main id="main-content" className="mx-auto max-w-7xl px-5 py-28"><p className="font-bold text-sky-800">404</p><h1 className="mt-3 text-4xl font-bold">페이지를 찾을 수 없습니다.</h1><Link className="mt-8 inline-block font-bold text-sky-800" href="/">홈으로 돌아가기 →</Link></main>; }

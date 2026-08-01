@@ -1,0 +1,1 @@
+import { Section } from "@/app/components/Section"; export default function LiveEventPage() { return <main id="main-content"><Section><h1 className="text-4xl font-bold">현장 안내</h1><p className="mt-5">현재 진행 중인 현장 안내가 없습니다.</p></Section></main>; }

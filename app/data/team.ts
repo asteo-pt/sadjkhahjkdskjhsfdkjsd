@@ -1,0 +1,1 @@
+export const team = [{ role: "기획 · 운영", description: "프로그램을 설계하고 참여자를 맞이합니다." }, { role: "관측 안내", description: "밤하늘과 망원경을 친절하게 안내합니다." }, { role: "교육 콘텐츠", description: "배움과 기록을 위한 자료를 만듭니다." }] as const;

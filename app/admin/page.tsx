@@ -1,0 +1,1 @@
+import { Section } from "@/app/components/Section"; export default function AdminPage() { return <main id="main-content"><Section><h1 className="text-4xl font-bold">관리자 대시보드</h1><p className="mt-4">콘텐츠, 일정, 참여자, 통계, 문의를 관리할 수 있도록 API와 데이터 구조가 준비되어 있습니다.</p></Section></main>; }

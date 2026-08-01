@@ -1,0 +1,1 @@
+import { Section } from "@/app/components/Section"; export default function CommunityPage() { return <main id="main-content"><Section><h1 className="text-4xl font-bold">커뮤니티</h1><p className="mt-4">자유 게시판, 관측 후기, 질문, 연구 모집 기능을 위한 확장 공간입니다.</p></Section></main>; }

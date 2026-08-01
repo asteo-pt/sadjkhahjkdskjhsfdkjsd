@@ -1,0 +1,1 @@
+"use client"; export default function ErrorPage({ reset }: { reset: () => void }) { return <main className="mx-auto max-w-7xl px-5 py-28"><h1 className="text-4xl font-bold">문제가 발생했습니다.</h1><p className="mt-4">잠시 후 다시 시도해 주세요.</p><button className="mt-8 rounded-full bg-sky-500 px-5 py-3 font-bold" onClick={reset}>다시 시도</button></main>; }

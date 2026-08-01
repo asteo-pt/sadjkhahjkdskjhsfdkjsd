@@ -1,0 +1,1 @@
+import { Section } from "@/app/components/Section"; export default function NoticePage() { return <main id="main-content"><Section><h1 className="text-4xl font-bold">공지사항</h1><p className="mt-5">등록된 공지사항이 없습니다. 새로운 소식은 준비되는 대로 안내합니다.</p></Section></main>; }

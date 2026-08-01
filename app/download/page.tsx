@@ -1,0 +1,1 @@
+import { Section } from "@/app/components/Section"; export default function DownloadPage() { return <main id="main-content"><Section><h1 className="text-4xl font-bold">다운로드 센터</h1><p className="mt-5">교육 자료, 관측 가이드, 활동 보고서를 준비하고 있습니다.</p></Section></main>; }

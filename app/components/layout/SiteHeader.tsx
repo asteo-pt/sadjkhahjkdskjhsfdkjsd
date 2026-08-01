@@ -1,0 +1,10 @@
+"use client";
+import Link from "next/link";
+import { Menu, X, ChevronDown, Telescope } from "lucide-react";
+import { useState } from "react";
+import { navigation } from "@/app/data/navigation";
+
+export function SiteHeader() {
+  const [open, setOpen] = useState(false);
+  return <header className="sticky top-0 z-50 border-b border-white/10 bg-[#07101d]/95 text-white backdrop-blur"><div className="mx-auto flex min-h-16 max-w-7xl items-center justify-between px-5"><Link href="/" className="flex items-center gap-2 font-bold" aria-label="망원경으로 보이는 세상 홈"><Telescope size={21} aria-hidden="true" />망원경으로 보이는 세상</Link><nav aria-label="주요 메뉴" className="hidden items-center gap-5 xl:flex">{navigation.map((item) => <div className="group relative" key={item.href}><Link href={item.href} className="flex items-center gap-1 py-5 text-sm hover:text-sky-300">{item.label}{item.children && <ChevronDown size={14} aria-hidden="true" />}</Link>{item.children && <div className="invisible absolute left-0 w-44 rounded-lg bg-white p-2 text-slate-900 opacity-0 shadow-xl transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">{item.children.map((child) => <Link key={child.href} href={child.href} className="block rounded-md px-3 py-2 text-sm hover:bg-slate-100">{child.label}</Link>)}</div>}</div>)}</nav><button type="button" className="grid size-10 place-items-center xl:hidden" aria-label={open ? "메뉴 닫기" : "메뉴 열기"} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></div>{open && <nav aria-label="모바일 주요 메뉴" className="border-t border-white/10 px-5 py-3 xl:hidden">{navigation.map((item) => <div key={item.href}><Link href={item.href} onClick={() => setOpen(false)} className="block py-3 font-medium">{item.label}</Link>{item.children?.map((child) => <Link key={child.href} href={child.href} onClick={() => setOpen(false)} className="block py-2 pl-4 text-sm text-slate-300">{child.label}</Link>)}</div>)}</nav>}</header>;
+}

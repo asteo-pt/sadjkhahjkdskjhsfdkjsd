@@ -1,0 +1,1 @@
+import { Section } from "@/app/components/Section"; export default function MoonPage() { return <main id="main-content"><Section><h1 className="text-4xl font-bold">오늘의 달</h1><p className="mt-4">달의 위상, 밝기, 출몰 시간과 추천 관측 정보를 제공하도록 준비 중입니다.</p></Section></main>; }
